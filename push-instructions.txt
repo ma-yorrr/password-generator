@@ -1,0 +1,14 @@
+# Git / GitHub push instructions (HTTPS)
+1. Create a new repository on GitHub (via web UI). Note the repository URL, e.g.:
+   https://github.com/your-username/password-generator.git
+
+2. From this project folder run:
+   git init
+   git add .
+   git commit -m "Initial commit — secure password generator"
+   git branch -M main
+   git remote add origin https://github.com/your-username/password-generator.git
+   git push -u origin main
+
+If you prefer SSH, add the SSH remote (git@github.com:your-username/password-generator.git) instead of the HTTPS URL.
+If GitHub requires 2FA with HTTPS, use a Personal Access Token (PAT) when prompted for password, or use the GitHub CLI (`gh repo create`) to simplify authentication.
